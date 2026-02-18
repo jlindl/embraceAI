@@ -8,7 +8,26 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { SparklesCore } from '@/components/ui/Sparkles';
 
-const articles = [
+// Define the interface for the article to handle the optional gradient property
+interface Article {
+    id: string;
+    tag: string;
+    title: string;
+    description: string;
+    author: string;
+    date: string;
+    image: string;
+    readTime: string;
+    cta: string;
+    link: string;
+    icon: any;
+    color: string;
+    border: string;
+    glow: string;
+    gradient?: string;
+}
+
+const articles: Article[] = [
     {
         id: 'seo-death',
         tag: 'INTELLIGENCE',
@@ -23,7 +42,8 @@ const articles = [
         icon: Zap,
         color: 'text-yellow-400',
         border: 'border-yellow-500/50',
-        glow: 'shadow-yellow-500/20'
+        glow: 'shadow-yellow-500/20',
+        gradient: 'from-yellow-400/20 via-yellow-400/5 to-transparent'
     },
     {
         id: 'algo-warfare',
@@ -39,7 +59,8 @@ const articles = [
         icon: TrendingUp,
         color: 'text-emerald-400',
         border: 'border-emerald-500/50',
-        glow: 'shadow-emerald-500/20'
+        glow: 'shadow-emerald-500/20',
+        gradient: 'from-emerald-400/20 via-emerald-400/5 to-transparent'
     },
     {
         id: 'hyper-agents',
@@ -55,7 +76,8 @@ const articles = [
         icon: Cpu,
         color: 'text-cyan-400',
         border: 'border-cyan-500/50',
-        glow: 'shadow-cyan-500/20'
+        glow: 'shadow-cyan-500/20',
+        gradient: 'from-cyan-400/20 via-cyan-400/5 to-transparent'
     }
 ];
 
